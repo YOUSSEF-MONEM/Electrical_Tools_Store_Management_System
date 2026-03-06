@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ElectricalToolsStore.Application/ElectricalToolsStore.Application.csproj" />
+  <Project Path="Electrical_Tools_Store_Management_System.Core/ElectricalToolsStore.Core.csproj" />
+  <Project Path="Electrical_Tools_Store_Management_System.EF/ElectricalToolsStore.Infrastructure.csproj" />
+  <Project Path="Electrical_Tools_Store_Management_System/ElectricalToolsStore.csproj" />
+</Solution>
